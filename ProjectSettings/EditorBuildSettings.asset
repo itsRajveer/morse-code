@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/HomeScene.unity
+    guid: ef7a4a896952b0f449e162c37bc61558
+  - enabled: 1
+    path: Assets/Scenes/Level1Scene.unity
+    guid: e78a7207a70ce1c468cd229c06414710
+  - enabled: 0
+    path: Assets/Scenes/Morse-Code.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Level2Scene.unity
+    guid: 7b607b852fa4f9e4dabbc5784dd8b049
+  - enabled: 1
+    path: Assets/Scenes/Level3Scene.unity
+    guid: 8fa990eea0885df42b55537a582a17f3
+  - enabled: 1
+    path: Assets/Scenes/Level4Scene.unity
+    guid: 23946358bce1f8d42b792e50a9378319
+  - enabled: 1
+    path: Assets/Scenes/Level5Scene.unity
+    guid: 9dba65cb29c17ee448b7d3a840c5531a
+  - enabled: 0
+    path: Assets/GameScene.unity
+    guid: 8b135c997cdb6574996a9d856dca424f
+  - enabled: 1
+    path: Assets/Scenes/MorseCodeScene.unity
+    guid: 7f63af8b3dbfdba4aa143debc70ea2a0
+  m_configObjects: {}
